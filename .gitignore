@@ -1,0 +1,7 @@
+node_modules/
+*.log
+.DS_Store
+
+# dist/index.js is committed so the plugin works when installed from the
+# marketplace without a build step.
+

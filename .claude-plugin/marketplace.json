@@ -1,0 +1,13 @@
+{
+  "name": "codetime",
+  "owner": {
+    "name": "JianyueLab"
+  },
+  "plugins": [
+    {
+      "name": "claude-code-codetime",
+      "source": "./",
+      "description": "CodeTime plugin for Claude Code - track your AI coding activity on codetime.dev"
+    }
+  ]
+}

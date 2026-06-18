@@ -1,0 +1,32 @@
+{
+  "name": "claude-code-codetime",
+  "version": "0.1.0",
+  "description": "CodeTime plugin for Claude Code - track your AI coding activity on codetime.dev",
+  "bin": {
+    "claude-code-codetime": "dist/index.js"
+  },
+  "scripts": {
+    "prebuild": "node scripts/generate-version.js",
+    "build": "node scripts/generate-version.js && esbuild src/index.ts --bundle --platform=node --outfile=dist/index.js",
+    "watch": "node scripts/generate-version.js && tsc --watch --noEmit",
+    "typecheck": "tsc --noEmit"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jianyuelab/claude-code-codetime.git"
+  },
+  "keywords": [
+    "claude",
+    "claude-code",
+    "codetime",
+    "time-tracking",
+    "ai"
+  ],
+  "author": "JianyueLab",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.9.2",
+    "esbuild": "^0.25.12",
+    "typescript": "^5.2.2"
+  }
+}
